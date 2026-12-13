@@ -126,7 +126,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   // --- 5. Active Navigation Link on Scroll ---
-  const sections = document.querySelectorAll('section[id]');
+  const sections = document.querySelectorAll('section[id], #certifications');
   const navLinkItems = document.querySelectorAll('.nav-menu .nav-link');
 
   const highlightNavOnScroll = () => {
@@ -134,7 +134,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     sections.forEach(current => {
       const sectionHeight = current.offsetHeight;
-      const sectionTop = current.offsetTop;
+      const sectionTop = current.getBoundingClientRect().top + window.pageYOffset;
       const sectionId = current.getAttribute('id');
 
       if (scrollY >= sectionTop && scrollY < sectionTop + sectionHeight) {
@@ -148,7 +148,15 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   };
 
+  navLinkItems.forEach(link => {
+    link.addEventListener('click', () => {
+      navLinkItems.forEach(item => item.classList.remove('active'));
+      link.classList.add('active');
+    });
+  });
+
   window.addEventListener('scroll', highlightNavOnScroll, { passive: true });
+  highlightNavOnScroll();
 
   // --- 6. Scroll Reveal Observer ---
   const revealElements = document.querySelectorAll('.reveal');
@@ -358,4 +366,76 @@ document.addEventListener('DOMContentLoaded', () => {
       avatarFallback.style.display = 'none';
     });
   }
+
+  // --- 11. Project Screenshot Gallery Switcher, Details Modal & Certificate Lightbox Preview (Appended) ---
+  document.querySelectorAll('.project-preview-thumb').forEach(thumb => {
+    thumb.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const card = thumb.closest('.project-card');
+      const mainImg = card?.querySelector('.project-image-box > img');
+      const newSrc = thumb.getAttribute('data-src');
+      const newAlt = thumb.getAttribute('data-alt');
+      if (mainImg && newSrc) {
+        mainImg.src = newSrc;
+        if (newAlt) {
+          mainImg.alt = newAlt;
+        }
+        card.querySelectorAll('.project-preview-thumb').forEach(btn => btn.classList.remove('active'));
+        thumb.classList.add('active');
+      }
+    });
+  });
+
+  const projectDetailsBtn = document.getElementById('hrProjectDetailsBtn');
+  const projectDetailsModal = document.getElementById('projectDetailsModal');
+  const projectDetailsClose = document.getElementById('projectDetailsClose');
+
+  const closeProjectDetailsModal = () => {
+    if (!projectDetailsModal) return;
+    projectDetailsModal.classList.remove('active');
+    document.body.style.overflow = '';
+  };
+
+  if (projectDetailsBtn && projectDetailsModal) {
+    projectDetailsBtn.addEventListener('click', () => {
+      projectDetailsModal.classList.add('active');
+      document.body.style.overflow = 'hidden';
+    });
+  }
+
+  if (projectDetailsClose) {
+    projectDetailsClose.addEventListener('click', closeProjectDetailsModal);
+  }
+
+  if (projectDetailsModal) {
+    projectDetailsModal.addEventListener('click', (e) => {
+      if (e.target === projectDetailsModal) {
+        closeProjectDetailsModal();
+      }
+    });
+  }
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && projectDetailsModal && projectDetailsModal.classList.contains('active')) {
+      closeProjectDetailsModal();
+    }
+  });
+
+  document.querySelectorAll('.cert-thumb-box').forEach(box => {
+    const triggerCertLightbox = () => {
+      const img = box.querySelector('img');
+      const title = box.closest('.cert-card')?.querySelector('.cert-title')?.textContent || 'Certificate';
+      if (img && img.src) {
+        openLightbox(img.src, title.trim());
+      }
+    };
+
+    box.addEventListener('click', triggerCertLightbox);
+    box.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        triggerCertLightbox();
+      }
+    });
+  });
 });

@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1020"/>
+      <stop offset="60%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#1A1336"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.92"/>
+    </linearGradient>
+    <radialGradient id="orbPurple" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbBlue" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <circle cx="240" cy="140" r="280" fill="url(#orbPurple)"/>
+  <circle cx="1060" cy="580" r="300" fill="url(#orbBlue)"/>
+
+  <!-- Top Navigation Bar -->
+  <rect x="0" y="0" width="1280" height="76" fill="#0D1326" fill-opacity="0.92"/>
+  <line x1="0" y1="76" x2="1280" y2="76" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+
+  <!-- Brand -->
+  <rect x="44" y="20" width="36" height="36" rx="10" fill="url(#accentGrad)"/>
+  <path d="M55 42 C58 32, 66 30, 69 38 C65 40, 61 44, 55 42 Z" fill="#0B1020"/>
+  <circle cx="62" cy="31" r="3" fill="#0B1020"/>
+  <text x="94" y="45" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, sans-serif" font-size="22" font-weight="700" fill="#F8FAFC">Beauty Salon</text>
+  <text x="236" y="45" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="600" fill="#A78BFA">Management Portal</text>
+
+  <!-- Nav Links -->
+  <text x="530" y="44" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, sans-serif" font-size="16" font-weight="600" fill="#38BDF8">Services</text>
+  <rect x="530" y="54" width="66" height="3" rx="1.5" fill="url(#accentGrad)"/>
+  <text x="635" y="44" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, sans-serif" font-size="16" font-weight="500" fill="#94A3B8">Appointments</text>
+  <text x="778" y="44" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, sans-serif" font-size="16" font-weight="500" fill="#94A3B8">Stylists</text>
+  <text x="870" y="44" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, sans-serif" font-size="16" font-weight="500" fill="#94A3B8">Reviews</text>
+
+  <!-- Header CTA -->
+  <rect x="1074" y="19" width="162" height="38" rx="10" fill="url(#accentGrad)"/>
+  <text x="1155" y="43" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, sans-serif" font-size="14" font-weight="700" fill="#0B1020">+ Book Session</text>
+
+  <!-- Left Section Header: Service Catalog -->
+  <text x="44" y="122" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, sans-serif" font-size="22" font-weight="700" fill="#F8FAFC">Salon Service Catalog</text>
+  <text x="44" y="146" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, sans-serif" font-size="14" fill="#94A3B8">Dynamic JSP catalog &amp; real-time appointment availability</text>
+
+  <!-- Filter Pills -->
+  <rect x="520" y="110" width="70" height="30" rx="15" fill="rgba(139,92,246,0.22)" stroke="#8B5CF6" stroke-width="1"/>
+  <text x="555" y="130" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#F8FAFC">All</text>
+  <rect x="602" y="110" width="84" height="30" rx="15" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+  <text x="644" y="130" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="13" fill="#94A3B8">Hair Care</text>
+  <rect x="698" y="110" width="96" height="30" rx="15" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+  <text x="746" y="130" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="13" fill="#94A3B8">Skin &amp; Spa</text>
+
+  <!-- Service Card 1 -->
+  <rect x="44" y="172" width="365" height="238" rx="16" fill="url(#cardGrad)" stroke="rgba(139,92,246,0.45)" stroke-width="1.5"/>
+  <rect x="64" y="192" width="325" height="96" rx="10" fill="rgba(139,92,246,0.12)" stroke="rgba(139,92,246,0.22)" stroke-width="1"/>
+  <!-- Hair Styling Icon -->
+  <circle cx="114" cy="240" r="26" fill="rgba(139,92,246,0.22)" stroke="#A78BFA" stroke-width="1.5"/>
+  <path d="M104 250 L124 230 M104 230 L118 244 M118 244 C122 248, 126 244, 122 240" stroke="#F8FAFC" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+  <text x="156" y="232" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="17" font-weight="700" fill="#F8FAFC">Signature Hair Styling</text>
+  <text x="156" y="256" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="13" fill="#94A3B8">Cut, Wash &amp; Blow-Dry</text>
+  <rect x="64" y="306" width="88" height="26" rx="6" fill="rgba(56,189,248,0.14)"/>
+  <text x="108" y="323" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="600" fill="#38BDF8">45 mins</text>
+  <rect x="162" y="306" width="94" height="26" rx="6" fill="rgba(16,185,129,0.14)"/>
+  <text x="209" y="323" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="600" fill="#34D399">Available</text>
+  <text x="64" y="378" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="22" font-weight="800" fill="#F8FAFC">LKR 4,500</text>
+  <rect x="275" y="352" width="114" height="36" rx="8" fill="rgba(139,92,246,0.22)" stroke="#8B5CF6" stroke-width="1"/>
+  <text x="332" y="375" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#F8FAFC">Selected</text>
+
+  <!-- Service Card 2 -->
+  <rect x="429" y="172" width="365" height="238" rx="16" fill="url(#cardGrad)" stroke="rgba(255,255,255,0.09)" stroke-width="1"/>
+  <rect x="449" y="192" width="325" height="96" rx="10" fill="rgba(56,189,248,0.09)" stroke="rgba(56,189,248,0.18)" stroke-width="1"/>
+  <circle cx="499" cy="240" r="26" fill="rgba(56,189,248,0.18)" stroke="#38BDF8" stroke-width="1.5"/>
+  <path d="M499 224 C509 233, 511 245, 499 255 C487 245, 489 233, 499 224 Z" fill="none" stroke="#F8FAFC" stroke-width="2"/>
+  <text x="541" y="232" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="17" font-weight="700" fill="#F8FAFC">Hydra Glow Facial</text>
+  <text x="541" y="256" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="13" fill="#94A3B8">Deep Cleanse &amp; Serum Therapy</text>
+  <rect x="449" y="306" width="88" height="26" rx="6" fill="rgba(56,189,248,0.14)"/>
+  <text x="493" y="323" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="600" fill="#38BDF8">60 mins</text>
+  <rect x="547" y="306" width="94" height="26" rx="6" fill="rgba(16,185,129,0.14)"/>
+  <text x="594" y="323" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="600" fill="#34D399">Available</text>
+  <text x="449" y="378" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="22" font-weight="800" fill="#F8FAFC">LKR 6,800</text>
+  <rect x="660" y="352" width="114" height="36" rx="8" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.14)" stroke-width="1"/>
+  <text x="717" y="375" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#E2E8F0">Select</text>
+
+  <!-- Service Card 3 -->
+  <rect x="44" y="432" width="365" height="238" rx="16" fill="url(#cardGrad)" stroke="rgba(255,255,255,0.09)" stroke-width="1"/>
+  <rect x="64" y="452" width="325" height="96" rx="10" fill="rgba(167,139,250,0.09)" stroke="rgba(167,139,250,0.18)" stroke-width="1"/>
+  <circle cx="114" cy="500" r="26" fill="rgba(167,139,250,0.18)" stroke="#A78BFA" stroke-width="1.5"/>
+  <path d="M102 504 C108 492, 120 492, 126 504 M106 510 L122 510" stroke="#F8FAFC" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+  <text x="156" y="492" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="17" font-weight="700" fill="#F8FAFC">Aromatherapy Spa</text>
+  <text x="156" y="516" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="13" fill="#94A3B8">Relaxing Essential Oil Session</text>
+  <rect x="64" y="566" width="88" height="26" rx="6" fill="rgba(56,189,248,0.14)"/>
+  <text x="108" y="583" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="600" fill="#38BDF8">75 mins</text>
+  <rect x="162" y="566" width="94" height="26" rx="6" fill="rgba(16,185,129,0.14)"/>
+  <text x="209" y="583" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="600" fill="#34D399">Available</text>
+  <text x="64" y="638" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="22" font-weight="800" fill="#F8FAFC">LKR 8,200</text>
+  <rect x="275" y="612" width="114" height="36" rx="8" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.14)" stroke-width="1"/>
+  <text x="332" y="635" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#E2E8F0">Select</text>
+
+  <!-- Service Card 4 -->
+  <rect x="429" y="432" width="365" height="238" rx="16" fill="url(#cardGrad)" stroke="rgba(255,255,255,0.09)" stroke-width="1"/>
+  <rect x="449" y="452" width="325" height="96" rx="10" fill="rgba(56,189,248,0.09)" stroke="rgba(56,189,248,0.18)" stroke-width="1"/>
+  <circle cx="499" cy="500" r="26" fill="rgba(56,189,248,0.18)" stroke="#38BDF8" stroke-width="1.5"/>
+  <polygon points="499,484 504,495 516,496 507,504 509,515 499,509 489,515 491,504 482,496 494,495" fill="none" stroke="#F8FAFC" stroke-width="1.8"/>
+  <text x="541" y="492" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="17" font-weight="700" fill="#F8FAFC">Bridal &amp; Event Makeup</text>
+  <text x="541" y="516" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="13" fill="#94A3B8">HD Styling &amp; Consultation</text>
+  <rect x="449" y="566" width="88" height="26" rx="6" fill="rgba(56,189,248,0.14)"/>
+  <text x="493" y="583" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="600" fill="#38BDF8">90 mins</text>
+  <rect x="547" y="566" width="94" height="26" rx="6" fill="rgba(245,158,11,0.16)"/>
+  <text x="594" y="583" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="12" font-weight="600" fill="#FBBF24">2 Slots Left</text>
+  <text x="449" y="638" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="22" font-weight="800" fill="#F8FAFC">LKR 14,500</text>
+  <rect x="660" y="612" width="114" height="36" rx="8" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.14)" stroke-width="1"/>
+  <text x="717" y="635" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#E2E8F0">Select</text>
+
+  <!-- Right Panel: Appointment Scheduling -->
+  <rect x="824" y="108" width="412" height="562" rx="18" fill="url(#cardGrad)" stroke="rgba(139,92,246,0.35)" stroke-width="1.5"/>
+  <text x="854" y="150" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="20" font-weight="700" fill="#F8FAFC">Book Appointment</text>
+  <text x="854" y="174" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="13" fill="#94A3B8">Client booking validation via Servlets &amp; JSP</text>
+  <line x1="854" y1="194" x2="1206" y2="194" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+
+  <!-- Form Field 1 -->
+  <text x="854" y="226" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#CBD5E1">Selected Service</text>
+  <rect x="854" y="238" width="352" height="44" rx="10" fill="#0B1020" stroke="rgba(139,92,246,0.45)" stroke-width="1"/>
+  <text x="872" y="265" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="14" font-weight="600" fill="#F8FAFC">Signature Hair Styling (45 mins)</text>
+
+  <!-- Form Field 2 -->
+  <text x="854" y="312" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#CBD5E1">Preferred Date</text>
+  <rect x="854" y="324" width="352" height="44" rx="10" fill="#0B1020" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+  <text x="872" y="351" font-family="'JetBrains Mono', monospace" font-size="14" fill="#E2E8F0">2026-05-18</text>
+  <text x="1152" y="351" font-family="'JetBrains Mono', monospace" font-size="12" fill="#38BDF8">Valid</text>
+
+  <!-- Time Slots -->
+  <text x="854" y="398" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#CBD5E1">Available Time Slots</text>
+  <rect x="854" y="412" width="168" height="40" rx="8" fill="#0B1020" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+  <text x="938" y="437" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="13" fill="#94A3B8">10:00 AM</text>
+
+  <rect x="1038" y="412" width="168" height="40" rx="8" fill="rgba(56,189,248,0.16)" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="1122" y="437" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="13" font-weight="700" fill="#38BDF8">11:30 AM</text>
+
+  <rect x="854" y="464" width="168" height="40" rx="8" fill="#0B1020" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+  <text x="938" y="489" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="13" fill="#94A3B8">02:00 PM</text>
+
+  <rect x="1038" y="464" width="168" height="40" rx="8" fill="#0B1020" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+  <text x="1122" y="489" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="13" fill="#94A3B8">04:30 PM</text>
+
+  <!-- Server Status Box -->
+  <rect x="854" y="524" width="352" height="52" rx="10" fill="rgba(16,185,129,0.08)" stroke="rgba(16,185,129,0.28)" stroke-width="1"/>
+  <circle cx="876" cy="550" r="5" fill="#10B981"/>
+  <text x="892" y="546" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#34D399">Apache Tomcat Backend Ready</text>
+  <text x="892" y="564" font-family="'JetBrains Mono', monospace" font-size="11" fill="#94A3B8">BookingController • JSP Validation Active</text>
+
+  <!-- Submit Button -->
+  <rect x="854" y="596" width="352" height="48" rx="12" fill="url(#accentGrad)"/>
+  <text x="1030" y="626" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="15" font-weight="700" fill="#0B1020">Confirm Appointment</text>
+</svg>
